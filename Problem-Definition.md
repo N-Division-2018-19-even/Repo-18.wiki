@@ -39,7 +39,7 @@
 
  3. The robot should be safe to perform all the operations.
 
- 4.The robot should be able to detect the signals.
+ 4. The robot should be able to detect the signals.
 
 ## 1.2 Prioritize the identified design objectives 
 
