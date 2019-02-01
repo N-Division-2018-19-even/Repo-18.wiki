@@ -23,10 +23,10 @@
 ### Following was the information obtained through basic research and customer interaction .
 | Observation and from Lit. survey|Requirements|
 |-----------------------------------|------------|
-|The users should be able to use the robot easily.|The total weight of robot should not exceed 3Kgs.|	
-|Users required durable robot for efficient work.|The robot should be useful atleast for  two years.|
+|The users should be able to use the robot easily.|The total weight of robot should not exceed 3 Kg.|	
+|Users require durable robot for efficient work.|The robot should be useful at least for  two years.|
 |Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough surface.|
-|Users should need a good battery backup of robot.|The robot should work continuously for 3 hours.|
+|Users should need a good battery backup of robot.|The robot should be able to work continuously and efficiently  for 3 hours.|
 |Considering the cost of all components that are used in product.|The total budget should be in the range of 4000-5000 Rs.
  
 
