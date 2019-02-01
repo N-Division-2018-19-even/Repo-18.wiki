@@ -7,7 +7,7 @@
 |Question such as|This question helps designer to|
 |---------------|--------------------------------|
 |1.What is your primary requirement?|
-|2.What is the budge of the project?|	Identify Client’s Objectives
+|2.What is the budget of the project?|	Identify Client’s Objectives
 |3.How should be the power backup of the robot?|	
 |4. What should be the dimensions of the robot?|
 |5.How much weight of bomb can be lifted by the robot?|	
