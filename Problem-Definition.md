@@ -7,15 +7,16 @@
 |Question such as|This question helps designer to|
 |---------------|--------------------------------|
 |1.What is your primary requirement?|
-|2.What is the budget of the project?|	Identify Client’s Objectives
+|2.On what all types of surfaces can it move on  easily and efficiently?|	Identify Client’s Objectives
 |3.How should be the power backup of the robot?|	
 |4. What should be the dimensions of the robot?|
 |5.How much weight of bomb can be lifted by the robot?|	
 |6.What is the time duration to complete the project?| Identify Constraints
-|7.What should be the maximum weight of the prototype?|	
-|8.How should the robot interact with the user?|	Establish Functions
-|9.What should be the efficiency of the  robot?|
-|10.On what all types of surfaces can it move on  easily and efficiently?|	
+|7.What should be the maximum weight of the prototype?|
+|8.What is the budget of the project?|
+|9.How should the robot interact with the user?|	Establish Functions
+|10.What should be the efficiency of the  robot?|
+	
 
 
 ### Following was the information obtained through basic research and customer interaction .
@@ -50,16 +51,16 @@ c. The robot should be safe enough to perform the operations performed by it.
 ### 3.Cost of the robot
 
 ## Problem Definition version1.1
-### “Design a robot which is gesture controlled, affordable, more efficient and safe to use “
+### “Design a robot which is gesture controlled, affordable, efficient and safe to use “
 
 ## 1.3Identify Constraints 
 ### 1. Weight of the Robot should not exceed above 4 Kg.
 ### 2. Dimensions of robot should be 20X20X20cm.
-### 3. Robot should move on all kind of surface.
-### 4. Cost of robot should not exceed 4000 Rs.
+### 3. Robot should move on all kind of surfaces.
+### 4. Cost of the  robot should not exceed Rs 4000 .
 
 ## Problem Definition version1.2
-### Design a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm. Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs.
+### Design a robot which works on gesture control and  is affordable, efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm. Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs.
  
 ## 1.2Establish functions
 ### 1.Robot should be eco-friendly and detect all the command quickly and smoothly.
