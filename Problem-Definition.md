@@ -6,8 +6,8 @@
 ### 4. Users:Science Museum    
 |Question such as|This question helps designer to|
 |---------------|--------------------------------|
-|1.What is your primary requirement?|Objective
-|2.On what all types of surfaces can it move on  easily?|Objective
+|1.What are  your primary requirements?|Objective
+|2.On what all types of surfaces can it move on ?|Objective
 |3.How should be the power backup of the robot?|Objective	
 |4. What should be the dimensions of the robot?|Objective
 |5.How much weight can be lifted by the robot?|	Constraint
@@ -23,11 +23,11 @@
 ### Following was the information obtained through basic research and customer interaction.
 | Observation and from Lit. survey|Requirements|
 |-----------------------------------|------------|
-|The users should be able to use the robot easily.|The total weight of robot should not exceed 3 Kg.|	
-|Users require durable robot for efficient work.|The robot should be useful at least for  two years.|
-|Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough surface.|
-|Users should need a good battery backup of robot.|The robot should be able to work continuously and efficiently for 3 hours.|
-|Considering the cost of all components that are used in product, this was the best estimated price.|The total budget should be in the range of 4000-5000 Rs.|
+|The user should be able to use the robot easily.|The total weight of robot should not exceed 3 Kg.|	
+|Users require durable robot for efficient work.|The robot should be useful for at least two years.|
+|Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough and rugged  surfaces.|
+|Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.|
+|Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of 3500-4000 Rs.|
  
 
 
@@ -37,8 +37,9 @@
  
  2. The robot should be durable and affordable.
 
- 3. The robot should be safe to perform all operations.
+ 3. The robot should be safe to perform all the operations.
 
+ 4.The robot should be able to detect the signals.
 
 ## 1.2 Prioritize the identified design objectives 
 
@@ -50,30 +51,30 @@
 |Battery backup|0|***|1|1|
 |Affordable|0|0|***|0|
  
-### Rank the objective in order decreasing value of importance 
+### Rank the objectives in order decreasing value of importance 
  1. Safety 
  2. Battery backup
  3. Affordable
 
 ## Problem Definition version 1.1
-### "Design a robot which works on gesture control, safe, has a good battery backup and is affordable"
+### "Design a  gesture controlled robot which works on signal detection, ensures safe operation , has a good battery backup and is affordable"
 
 ## 1.3 Identify Constraints 
- 1. Weight of the Robot should not exceed above 4 Kg.
- 2. Dimensions of robot should be 20X20X20cm.
- 3. Robot should move on all kind of surfaces.
- 4. Cost of the  robot should not exceed Rs 4000.
- 5. Robot should be rugged.
+ 1. Weight of the Robot should not exceed 4 Kg.
+ 2. Dimensions of the robot should be nearly  20X20X20cm.
+ 3. The robot should be able to move on all kinds of surface.
+ 4. The cost of the robot should not exceed Rs 4000.
+
 
 ## Problem Definition version 1.2
-### "Design a robot which works on gesture control, is safe, has a good battery backup and is affordable. The dimensions of the robot are 20x20x20cm and its weight should not exceed 4 kg. it should be able to move on all kind of surfaces and should be rugged. Cost of robot should not exceed 4000 rupees."
+### "Design a gesture controlled robot that ensures safety of operations, has a good battery backup and is affordable. The dimensions of the robot should be nearly  20x20x20cm and its weight should not exceed 4 kg. It should be able to move on all kinds of surface and should be rugged. The cost of the robot should not exceed INR 4000."
 
  
 ## 1.3 Establish functions
- 1. Robot should be able to detect all the commands quickly and move smoothly.
- 2. It should analyse the signals and convert them into mechanical work.
- 3. Robot should interact with the users.
+ 1. Robot should be able to detect all the commands  quickly and follow it efficiently.
+ 2. It should detect the signals and convert them into mechanical work.
+ 3. Robot should interact with the users and work as directed by the gestures.
 
 ## Problem Definition version 1.3
-### "Design an interactive robot which works on gesture control, is safe, has a good battery backup and is affordable. The dimensions of the robot are 20x20x20cm and its weight should not exceed 4 kg. It should be able to move on all kinds of surfaces and should be rugged. Cost of robot should not exceed 4000 rupees. The robot should be able to detect all the signals, analyse commands and convert them into mechanical work."
+### "Design a user interactive gesture-controlled robot that ensures the safety of operations, has a good battery backup and is affordable. The dimensions of the robot should be nearly 20x20x20cm and its weight should not exceed 4 kg. It should be able to move on all kinds of surface and should be rugged. The cost of robot should not exceed 4000 rupees. The robot should be able to detect all the signals, analyse commands and convert them into mechanical work.It should be able to detect the gestures as directed by the user."
 
