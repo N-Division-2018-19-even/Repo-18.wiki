@@ -14,7 +14,7 @@
 |6.What is the time duration to complete the project?| Identify Constraints
 |7.What should be the maximum weight of the prototype?|	
 |8.How should the robot interact with the user?|	Establish Functions
-|9.What should be the efficiency of robot?|
+|9.What should be the efficiency of the  robot?|
 |10.On what all types of surfaces can it move on  easily and efficiently?|	
 
 
