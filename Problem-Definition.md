@@ -16,6 +16,7 @@
 |8.What is the budget of the project?|
 |9.How should the robot interact with the user?|	Establish Functions
 |10.What should be the efficiency of the  robot?|
+|11.What all gestures can it detect ?|
 	
 
 
