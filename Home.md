@@ -112,7 +112,7 @@ What we observed while talking with other teams is that that all have their own 
 
 4.	It should appear well organized so that it can attract prospective clients.
 
-5.	The wire to be used should be insulated properly and there should not be any cuts.
+5.	The wire to be used need to be insulated properly and there should not be any cuts.
 
 6.	It should consume less power.
 
