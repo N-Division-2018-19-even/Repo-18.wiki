@@ -32,9 +32,13 @@
 
 
 ## 1.1 Prepare a list of design objectives
-a. The robot should be have a good battery backup and high working efficiency.
-b. The robot should be durable and affordable. 
-c. The robot should be safe to perform all operations.
+
+ 1. The robot should be have a good battery backup and high working efficiency.
+ 
+ 2. The robot should be durable and affordable.
+
+ 3. The robot should be safe to perform all operations.
+
 
 ## 1.2 Prioritize the identified design objectives 
 
@@ -66,9 +70,9 @@ c. The robot should be safe to perform all operations.
 
  
 ## 1.3 Establish functions
- 1.Robot should be able to detect all the commands quickly and move smoothly.
- 2.It should analyse the signals and convert them into mechanical work.
- 3.Robot should interact with the users.
+ 1. Robot should be able to detect all the commands quickly and move smoothly.
+ 2. It should analyse the signals and convert them into mechanical work.
+ 3. Robot should interact with the users.
 
 ## Problem Definition version 1.3
 ### "Design an interactive robot which works on gesture control, is safe, has a good battery backup and is affordable. The dimensions of the robot are 20x20x20cm and its weight should not exceed 4 kg. It should be able to move on all kinds of surfaces and should be rugged. Cost of robot should not exceed 4000 rupees. The robot should be able to detect all the signals, analyse commands and convert them into mechanical work."
