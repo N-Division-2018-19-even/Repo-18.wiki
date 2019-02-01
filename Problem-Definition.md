@@ -50,7 +50,7 @@ c. The robot should be safe enough to perform the operations performed by it.
 ### 3.Cost of the robot
 
 ## Problem Definition version1.1
-### “Design a robot which works based on gesture control which is affordable, more efficient and safe to use “
+### “Design a robot which is gesture controlled, affordable, more efficient and safe to use “
 
 ## 1.3Identify Constraints 
 ### 1. Weight of the Robot should not exceed above 4 Kg.
@@ -63,8 +63,8 @@ c. The robot should be safe enough to perform the operations performed by it.
  
 ## 1.2Establish functions
 ### 1.Robot should be eco-friendly and detect all the command quickly and smoothly.
-### 2.Work continously for 3 hours and should have no operational cost.
+### 2.Work continuously for 3 hours and should have no operational cost.
 ### 3.Robot should be rugged.
 
 ## Problen Definition version1.3
-### Design a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm.Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs. Robot should be eco-friendly and detect all the command quickly and smoothly. Work continously for 3 hours and should have no operational cost. Robot should be rugged.
+### Design a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm.Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs. Robot should be eco-friendly and detect all the command quickly and smoothly. Work continuously for 3 hours and should have no operational cost. Robot should be rugged.
