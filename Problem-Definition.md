@@ -15,7 +15,7 @@
 |7.What should be the maximum weight of the prototype?|	
 |8.How should the robot interact with the user?|	Establish Functions
 |9.What should be the efficiency of robot?|
-|10.what durability of the robot do you expect?|	
+|10.On what all types of surfaces can it move on  easily and efficiently?|	
 
 
 ### Following was the information obtained through basic research and customer interaction .
