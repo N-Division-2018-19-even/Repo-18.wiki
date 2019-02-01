@@ -17,20 +17,20 @@ One of the first recorded designs of a humanoid robot was made by Leonardo da Vi
 
 ![](https://autobotsystems.com/images/products/WELDING/Spot-Welding.jpg)
 
-figure(1)-A spot welding robot
+Figure(1)-A spot welding robot
 
 2.KUKA KR C4: Heat, Dust, aggressive fluids when the going gets tough for human workers, hough KUKA robot get going with outstanding performance in continuous operation. They are available as floor, ceiling, and self-mounted robots and for payloads fro m 6 to 1,300 kg.[6]
 
 ![](https://www.kuka.com/-/media/kuka-corporate/images/industries/metal/foundry/application_foundry_industrie.jpg?w=1400&hash=D3B0E9ED7283EDF85BD6C5B3B11355B6984FC8CD)
 
-figure(2)-KUKA KR C4, robot working in severe cold near a burner
+Figure(2)-KUKA KR C4, robot working in severe cold near a burner
 
 3.The Vinci Surgical System by Intuitive: A robot assists doctors which allow them to perform many types of complex procedures with more precision. It uses a technology called EndoWrist-flexible wrist that surgeons can bend and twist like human. According to the manufacturer, the da Vinci system is called “da Vinci” in part because Leonardo da Vinci
 invented the first robot. The artist Leonardo also used anatomical accuracy and three-dimensional details to bring his work to life. [7]
 
 ![](https://zdnet3.cbsistatic.com/hub/i/r/2016/04/14/227345c4-5252-427a-97ca-4cfcdbda9556/resize/770xauto/bad3b01b09812fe6250098d56d7ddcab/integrated-table-motion-with-full-system-gb.jpg)
 
-figure(3)-Robotic arm for surgery
+Figure(3)-Robotic arm for surgery
 
 
 
@@ -39,7 +39,7 @@ figure(3)-Robotic arm for surgery
 
 ![](https://www.popsci.com/sites/popsci.com/files/styles/1000_1x_/public/g_rn01_2016_fhr_remote-controlled_robot_inspects_suitcase_bombs_pic2.jpg?itok=PrO3fnmE)
 
-figure(4)-Bomb detector and disposal robot
+Figure(4)-Bomb detector and disposal robot
 
 
 
@@ -58,25 +58,66 @@ figure(4)-Bomb detector and disposal robot
 
 ## Components needed for the design:
 
-1)	Connecting wires
+1)	Connecting wires=>Depending upon the demands of the operations to be handled by the robot ,different types of 
+        connecting wires may be used.They are used to connect the different sections of the system.
 
-2)	Microcontroller
+       ![](http://www.robotictutorials.com/assets/wired%20robot/Rainbow.jpg)
+                        
+                        Figure(5)-Connecting wires
+        
 
-3)	Screws and Hinges
+2)	Microcontroller => A microcontroller has a dedicated input device and often (but not always) has a small LED or LCD display for output. A microcontroller also takes input from the device it is controlling and controls the device by sending signals to different components in the device.
 
-4)	IR sensor
+  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdVWK72fOMqkKP3sKLxcLsTu-hdUfx8CBMZHkeEzJMv80Q_xp)
+   Figure(6)-Microcontroller
 
-5)	DC motors
+3)	Screws and Hinges=> They are used to assemble and integrate  all the components in a complete device.
 
-6)	Motor Driver
+  ![](http://web.mit.edu/johnrom/www/design/boeing/images/image8.png)
 
-7)	Power supply
+       Figure(7)-Screws and hinges
 
-8)	Acrylic sheet
+4)	IR sensor=> IR sensors are widely used for measuring distances, so they can be used in robotics for obstacles avoidance. Active Infrared (IR) sensors can be an emitter and detector, which operate at the same wavelength. It is also known as photoelectric sensor working with reflective surfaces.
 
-9)	Arduino
+![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg)
 
-10)     Decoder
+    Figure(8)-IR sensors
+
+5)	DC motors=>At an electromechanical level, the DC motor is designed to convert the electrical current into energy that will drive the mechanics to a robot by applying a certain degree of torque to the motor shaft. Typically, a permanent magnet DC motor is used in the design and construction of robots.
+
+![](https://hackster.imgix.net/uploads/image/file/104920/F9OA96OII3H9252.LARGE.gif?auto=compress&gifq=35&w=740&h=555&fit=max)
+
+Figure(9)-DC motors
+
+6)	Motor Driver=> Motor drivers acts as an interface between the motors and the control circuits. Motor require high amount of current whereas the controller circuit works on low current signals. So the function of motor drivers is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor.
+
+![](https://ae01.alicdn.com/kf/HTB19x0LX6vuK1Rjy0Faq6x2aVXaT/L298N-L298P-4A-Dual-Channel-DC-Motor-Driver-Module-Stepper-Motor-Driver-Shield-for-Arduino-5.jpg_640x640.jpg)
+
+Figure(10)-Motor Drivers
+
+7)	Power supply=> The robots need power to provide the voltage signals that make the motors turn, the sensors operate and the robot brain. The simplest way of doing so is to use batteries. ... Rechargeable batteries can be used to help this.
+
+![](https://www.petervis.com/Raspberry_PI/Breadboard_Power_Supply/YwRobot_Breadboard_Power_Supply/Breadboard_Power_Supply_YwRobot_Headers.gif)
+
+Figure(11)-Breadboard power supply
+
+8)	Acrylic sheet=> Most people like to use acrylic Plexiglas sheets in place of glass for transparent applications.
+
+![](https://sc01.alicdn.com/kf/HTB1QjpedDnI8KJjSszbq6z4KFXaP/0-15mm-Transparent-Clear-PET-Plastic-Sheet.jpg_350x350.jpg)
+
+Figure(12)-Acrylic sheets
+
+9)	Arduino=>The Arduino Robot is the first official Arduino on wheels. The robot has two processors, one on each of its two boards. The Motor Board controls the motors, and the Control Board reads sensors and decides how to operate. Each of the boards is a full Arduino board programmable using the Arduino IDE
+
+![](https://www.arduino.cc/en/uploads/Guide/MotorBoardLabeled.png)
+
+Figure(13)-Arduino
+
+10)     Decoder=>A decoder is a circuit that changes a code into a set of signals and does the reverse of encoding.
+
+![](https://www.elprocus.com/wp-content/uploads/2013/08/MT8870C-MT8870C-Circuit.png)
+
+Figure(14)-Decoder
 
 
 
