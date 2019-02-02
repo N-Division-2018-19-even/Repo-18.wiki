@@ -6,6 +6,8 @@ A gesture controlled robot is a kind of robot which functions depending upon the
 
 ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
 
+Figure-Gesture controlled robot
+
 ## Benchmarks:
 
  The history of robots has its origin on the ancient world. The concept of creative machines that can operate autonomously dates back to classical times, but research into the function and potential uses of robots machines did not grow exponentially. The modern concept began to be developed with onset of the industrial revolution, which allowed the use of complex mechanics, and the subsequent introduction of electricity. Electricity made it possible to power compact motors. In 1941 and 1942 Isaac Asimov formulated 3 laws of robotics and in process coined the word, 'robotics'. By late 19th  century remotely operated vehicles were demonstrated in the form of remotely controlled torpedoes. The first electric autonomous robot was created by William Greg Walter in 1948 and 1949.
@@ -118,6 +120,12 @@ Figure(13)-Arduino
 ![](https://www.elprocus.com/wp-content/uploads/2013/08/MT8870C-MT8870C-Circuit.png)
 
 Figure(14)-Decoder
+
+11) Gyroscope=>MEMS (microelectromechanical system) gyros are small, inexpensive sensors that measure angular velocity. For example, if you want to balance a robot, a gyroscope can be used to measure rotation from the balanced position and send corrections to a motor.
+
+![](https://i.ytimg.com/vi/xOxqRbVzPKk/maxresdefault.jpg)
+
+Figure(15)-Gyroscope
 
 
 
