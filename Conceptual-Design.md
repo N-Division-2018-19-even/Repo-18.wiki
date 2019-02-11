@@ -32,7 +32,10 @@
 |•	After diffusing the bomb it holds the bomb and gets ready  to move |
 |•	It reverses the movement direction when gestures are passed |
 |•	It returns to its original position |
+	
+	
 
-	
-	
+## Functional tree
+![image](https://user-images.githubusercontent.com/46952231/52563556-c417b100-2e27-11e9-9b85-cf2310b8346c.png)
+
 
