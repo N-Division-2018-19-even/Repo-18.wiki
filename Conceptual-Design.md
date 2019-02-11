@@ -15,6 +15,24 @@
 ![image](https://user-images.githubusercontent.com/46952231/52562223-da237280-2e23-11e9-83d1-0f73f5eda294.png)
 
 
+## List of Functions of the system
+|1.Movement|
+|----------------|
+|•	Accepting the gestures and moving to the desired location| 
+
+|2.Diffusion|
+|-----------|
+|•	Robot receives messages via gestures|
+|•	It reads and analysis those gestures |
+|•	It cuts the wire |
+|•	Dismantles the bomb |
+
+|3.Holding and Placing|
+|---------------------|
+|•	After diffusing the bomb it holds the bomb and gets ready  to move |
+|•	It reverses the movement direction when gestures are passed |
+|•	It returns to its original position |
+
 	
 	
 
