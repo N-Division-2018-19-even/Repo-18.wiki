@@ -17,7 +17,7 @@
 
 
 ## List of Functions of the system
-|1.Movement|
+|1.Movements|
 |----------------|
 |•	Accepting the gestures and moving to the desired location| 
 
@@ -34,6 +34,26 @@
 |•	It reverses the movement direction when gestures are passed |
 |•	It returns to its original position |
 	
+|User interaction    |	System behaviour|
+|----------------|------------|
+|1.	Switch on/off |   •	Press the switch on or power it on|
+|                     |  •	Power off button pressing|	
+|                     |  •	It computes the full connection of the circuit|
+|                     |  •      Energy starts flowing|
+|                     |  •	Displays “power on”|
+|                     |  •      It disconnects the circuit|
+|                     |  •	Energy stops flowing|
+|                     |  •	Displays “power off”|
+|2.	Movements |  •	Instructs the device to move |	
+|                 |  •	Read the instruction|
+|                 |  •	Move in the specific direction|
+|3.	Detection  |  • Sense the obstacle in the gesture direction| 
+|                  |  •  Notify the presence| 
+|4.	Operation  |  •  Choose the specific wire to be cut off| 
+|                  |  •	Cut the wire as gestured by the user|
+|5.	Holding and Placing    |•	Pick up the bomb|
+|                              |•	Place it to the desired location|
+
 	
 
 ## Functional tree
@@ -41,3 +61,4 @@
 
 ## Glass Box
 ![image](https://user-images.githubusercontent.com/46952231/52624317-7dcc5b80-2ed4-11e9-9786-80c55493533d.png)
+
