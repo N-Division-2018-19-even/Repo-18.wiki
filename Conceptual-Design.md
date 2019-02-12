@@ -11,7 +11,8 @@
 
 
 ## Black Box
-![image](https://user-images.githubusercontent.com/46952231/52562223-da237280-2e23-11e9-83d1-0f73f5eda294.png)
+![image](https://user-images.githubusercontent.com/46952231/52624735-693c9300-2ed5-11e9-9b76-1f6716797b35.png)
+
 
 
 ## List of Functions of the system
