@@ -60,5 +60,5 @@
 ![image](https://user-images.githubusercontent.com/46952231/52563556-c417b100-2e27-11e9-9b85-cf2310b8346c.png)
 
 ## Glass Box
-![image](https://user-images.githubusercontent.com/46952231/52624317-7dcc5b80-2ed4-11e9-9786-80c55493533d.png)
+![image](https://user-images.githubusercontent.com/46952231/52631344-980e3580-2ee4-11e9-8a7a-9ed75102ef36.png)
 
