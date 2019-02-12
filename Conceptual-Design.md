@@ -3,13 +3,12 @@
 
 ## List of inputs and outputs of the system
 
-|Inputs	|  Outputs|
-|-------------------------|---------------------------|
-|Electrical energy  |	Mechanical energy|
-|Codes for different gestures |	Movement and beep sound|
-|
-|
-|
+|Contents|Inputs|Outputs|
+|--------------|-----------|----------------|
+|Energy|Electrical energy |Mechanical energy|
+|Material| Non-disposed bomb|Disposed bomb|
+|Data|Gestures|Beep sound|
+
 
 ## Black Box
 ![image](https://user-images.githubusercontent.com/46952231/52562223-da237280-2e23-11e9-83d1-0f73f5eda294.png)
