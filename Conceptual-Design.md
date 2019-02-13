@@ -70,7 +70,10 @@
 
 ## Conceptual designs
 
-![image](https://user-images.githubusercontent.com/46956675/52692103-f68cef80-2f88-11e9-9bff-813af193cddd.png)
+![image](https://user-images.githubusercontent.com/46956675/52700745-ad479a80-2f9e-11e9-83b1-bf2c0ce12c41.png)
+
+![image](https://user-images.githubusercontent.com/46956675/52700888-f992da80-2f9e-11e9-9485-068ba77cbb17.png)
+
 
 ![image](https://user-images.githubusercontent.com/46956675/52692332-a1051280-2f89-11e9-85ff-d013612bf2db.png)
 
