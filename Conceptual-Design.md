@@ -67,6 +67,18 @@
 |Diffusion|End nipper|Wire stripper|Diagonal cutter|Pliers|
 |Holding|Fingers of robot|Open container|Pressure Pipe|   |
 
+## Conceptual designs
+
+![image](https://user-images.githubusercontent.com/46956675/52692103-f68cef80-2f88-11e9-9bff-813af193cddd.png)
+
+![image](https://user-images.githubusercontent.com/46956675/52692332-a1051280-2f89-11e9-85ff-d013612bf2db.png)
+
+![image](https://user-images.githubusercontent.com/46956675/52692402-ceea5700-2f89-11e9-8139-8666146b17c1.png)
+
+![image](https://user-images.githubusercontent.com/46956675/52692463-fd683200-2f89-11e9-9033-7805bac8cf6b.png)
+
+
+
 
 
 
