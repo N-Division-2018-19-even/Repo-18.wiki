@@ -31,7 +31,7 @@
 |3.Holding and Placing|
 |---------------------|
 |•	After diffusing the bomb it holds the bomb and gets ready  to move |
-|•	It reverses the movement direction when gestures are passed |
+|•	It reverses the direction of motion when gestures are passed |
 |•	It returns to its original position |
 ### ## User-interaction and System behavior:
 	
