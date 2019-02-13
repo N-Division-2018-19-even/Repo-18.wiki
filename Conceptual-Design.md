@@ -69,16 +69,27 @@
 |Holding|Fingers of robot|Open container|Pressure Pipe|   |
 
 ## Conceptual designs
+### Design 1: 
 
 ![image](https://user-images.githubusercontent.com/46956675/52700745-ad479a80-2f9e-11e9-83b1-bf2c0ce12c41.png)
 
+### Design 2:
+
 ![image](https://user-images.githubusercontent.com/46956675/52700888-f992da80-2f9e-11e9-9485-068ba77cbb17.png)
+
+### Design 3:
 
 ![image](https://user-images.githubusercontent.com/46956675/52702221-cb62ca00-2fa1-11e9-8838-8ababcfd7e66.png)
 
+### Design 4:
+
 ![image](https://user-images.githubusercontent.com/46956675/52692402-ceea5700-2f89-11e9-8139-8666146b17c1.png)
 
+### Robotic hand(Sub-component):
+
 ![image](https://user-images.githubusercontent.com/46956675/52692332-a1051280-2f89-11e9-85ff-d013612bf2db.png)
+
+### Lifting sub-component:
 
 ![image](https://user-images.githubusercontent.com/46956675/52692463-fd683200-2f89-11e9-9033-7805bac8cf6b.png)
 
