@@ -34,25 +34,22 @@
 |•	It reverses the movement direction when gestures are passed |
 |•	It returns to its original position |
 	
-|User interaction    |	System behaviour|
-|----------------|------------|
-|1.	Switch on/off |   •	Press the switch on or power it on|
-|                     |  •	Power off button pressing|	
-|                     |  •	It computes the full connection of the circuit|
-|                     |  •      Energy starts flowing|
-|                     |  •	Displays “power on”|
-|                     |  •      It disconnects the circuit|
-|                     |  •	Energy stops flowing|
-|                     |  •	Displays “power off”|
-|2.	Movements |  •	Instructs the device to move |	
-|                 |  •	Read the instruction|
-|                 |  •	Move in the specific direction|
-|3.	Detection  |  • Sense the obstacle in the gesture direction| 
-|                  |  •  Notify the presence| 
-|4.	Operation  |  •  Choose the specific wire to be cut off| 
-|                  |  •	Cut the wire as gestured by the user|
-|5.	Holding and Placing    |•	Pick up the bomb|
-|                              |•	Place it to the desired location|
+|Operation  |User interaction    |	System behavior|
+|----------------|------------|---------------|
+|1.	Switch on/off |   	Press the switch on or power it on|  •	It computes the full connection of the circuit|
+|                     |                                           |  •      Energy starts flowing|
+|                     |                                           |  •	Displays “power on”|
+|                     |  	Power off button pressing      	 |  •      It disconnects the circuit|
+|                     |                                           |  •	Energy stops flowing|
+|                     |                                            |  •	Displays “power off”|
+|2.	Movements |  	Instructs the device to move 	|  •	Read the instruction|
+|                 |                                     |  •	Move in the specific direction|                
+|3.	Detection  |     Instructing the device         | • Sense the obstacle in the gesture direction| 
+|                  |                                    | •  Notify the presence| 
+|4.	Operation  |      Instructing the device        | •  Choose the specific wire to be cut off| 
+|                  |                                    |•	Cut the wire as gestured by the user|
+|5.	Holding and Placing    |  Instructing the device  |•	Pick up the bomb|
+|                              |                          |•	Place it to the desired location|
 
 	
 
@@ -61,4 +58,15 @@
 
 ## Glass Box
 ![image](https://user-images.githubusercontent.com/46952231/52631344-980e3580-2ee4-11e9-8a7a-9ed75102ef36.png)
+
+## Morphological chart
+
+|Function|Mean-1|Mean-2|Mean-3|Mean-4|
+|----------|-----------|-------------|-----------|------------|
+|Movement|Wheel|Belts|Air-cushion|Hybrid of belts and wheels|
+|Diffusion|End nipper|Wire stripper|Diagonal cutter|Pliers|
+|Holding|Fingers of robot|Open container|Pressure Pipe|   |
+
+
+
 
