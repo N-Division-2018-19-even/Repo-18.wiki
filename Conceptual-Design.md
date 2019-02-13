@@ -24,7 +24,7 @@
 |2.Diffusion|
 |-----------|
 |•	Robot receives messages via gestures|
-|•	It reads and analysis those gestures |
+|•	It reads and analyses those gestures |
 |•	It cuts the wire |
 |•	Dismantles the bomb |
 
