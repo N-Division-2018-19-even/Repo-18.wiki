@@ -18,10 +18,11 @@
 |+Score||||||
 |-Score|||||
 |Total|||||
+
 ### The best concept selected=
 
 ## Justification
-|Design idea no.|Objectives|score given|Justification|
+|Design Idea No.|Objectives|Score given|Justification|
 |--|------|--|--------------|
 |1|Safety|||
 ||User-friendly|||
