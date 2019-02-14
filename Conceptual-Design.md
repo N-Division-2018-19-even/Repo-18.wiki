@@ -65,7 +65,7 @@
 |Function|Mean-1|Mean-2|Mean-3|Mean-4|
 |----------|-----------|-------------|-----------|------------|
 |Movement|![image](https://user-images.githubusercontent.com/46952231/52801168-524b9b80-30a3-11e9-90ca-8da9bd2f159c.png)|![image](https://user-images.githubusercontent.com/46952231/52803566-529a6580-30a8-11e9-832a-a68b1f5d996e.png)|![image](https://user-images.githubusercontent.com/46952231/52804228-b3766d80-30a9-11e9-9afa-98841d86cade.png)|![image](https://user-images.githubusercontent.com/46952231/52804024-34813500-30a9-11e9-9250-75c7b7e09ced.png)|
-|Diffusion|End nipper|Wire stripper|Diagonal cutter|Pliers|
+|Diffusion|![image](https://user-images.githubusercontent.com/46952231/52804304-efa9ce00-30a9-11e9-9f49-111cf975aff1.png)|Wire stripper|Diagonal cutter|Pliers|
 |Holding|Fingers of robot|Open container|Pressure Pipe|   |
 
 ## Conceptual designs
