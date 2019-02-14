@@ -1,3 +1,46 @@
+# Phase 2: Conceptual Design 
+## Assign Weightage for the stated Objectives 
+
+|Objectives| Weightage |
+|----------|--------|
+|Safety|4|
+|User-friendly|3|
+|Cost|2|
+|Portability|1|
+
+
+## PUGH Chart
+|OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|Safety| | |Datum | | |
+|User-friendly | | |Datum| | |
+|Cost|| | Datum| | |
+|Portability| | |Datum|  | |
+|+Score||||||
+|-Score|||||
+|Total|||||
+### The best concept selected=
+
+## Justification
+|Design idea no.|Objectives|score given|Justification|
+|--|------|--|--------------|
+|1|Safety|||
+||User-friendly|||
+||Cost|||
+||Portability|||
+|2|Safety||
+||User-friendly|||
+||Cost|||
+||Portability||
+|3|Safety|||
+||User-friendly|||
+||Cost|||
+||Portability|||
+|4|Safety|||
+||User-friendly|||
+||Cost|||
+||Portability|||
+
+
 ## List of sub-systems
 1. Gesture control
 2. Movement in multiple directions
