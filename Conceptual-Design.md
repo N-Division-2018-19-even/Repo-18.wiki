@@ -86,15 +86,6 @@
 
 
 
-### Robotic hand(Sub-component):
-
-![image](https://user-images.githubusercontent.com/46956675/52692332-a1051280-2f89-11e9-85ff-d013612bf2db.png)
-
-### Lifting sub-component:
-
-![image](https://user-images.githubusercontent.com/46956675/52692463-fd683200-2f89-11e9-9033-7805bac8cf6b.png)
-
-
 
 
 
