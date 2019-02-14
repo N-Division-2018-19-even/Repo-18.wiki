@@ -64,7 +64,7 @@
 
 |Function|Mean-1|Mean-2|Mean-3|Mean-4|
 |----------|-----------|-------------|-----------|------------|
-|Gesture sensor controller|Accelerometer|Gyroscope|PIR
+|Gesture sensor controller|Accelerometer|![image](https://user-images.githubusercontent.com/46952231/52806331-bc1d7280-30ae-11e9-8729-d0126708a288.png)|PIR
 |Movement|![image](https://user-images.githubusercontent.com/46952231/52801168-524b9b80-30a3-11e9-90ca-8da9bd2f159c.png)|![image](https://user-images.githubusercontent.com/46952231/52803566-529a6580-30a8-11e9-832a-a68b1f5d996e.png)|![image](https://user-images.githubusercontent.com/46952231/52804228-b3766d80-30a9-11e9-9afa-98841d86cade.png)|![image](https://user-images.githubusercontent.com/46952231/52804024-34813500-30a9-11e9-9250-75c7b7e09ced.png)|
 |Diffusion|![image](https://user-images.githubusercontent.com/46952231/52804304-efa9ce00-30a9-11e9-9f49-111cf975aff1.png)|![image](https://user-images.githubusercontent.com/46952231/52804667-c63d7200-30aa-11e9-8675-547e28fbc70e.png)|![image](https://user-images.githubusercontent.com/46952231/52805154-fc2f2600-30ab-11e9-95af-1e85e8222c6b.png)|![image](https://user-images.githubusercontent.com/46952231/52805627-fe45b480-30ac-11e9-953b-be097f215b9c.png)|
 |Holding|Fingers of robot|Open container|Pressure Pipe|   |
