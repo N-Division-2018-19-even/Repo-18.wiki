@@ -41,6 +41,8 @@
 ||Cost|||
 ||Portability|||
 
+## Glass Box Representation
+
 
 ## List of sub-systems
 1. Gesture control
@@ -48,4 +50,40 @@
 3. Dismantling the bomb
 4. Holding the dismantled bomb
 
-## 
+## Interaction Details
+Material Interaction:
+Energy interaction:
+Data Interaction:
+Spatial Interaction:
+
+### Sub System 1
+||Sub System 2|Sub System 3|Sub System 4|
+|---|--------|-----------|-----------|
+|Material Interaction||||
+|Energy interaction||||
+|Data Interaction||||
+|Spatial Interaction||||
+
+### Sub System 2
+||Sub System 1|Sub System 3|Sub System 4|
+|---|--------|-----------|-----------|
+|Material Interaction||||
+|Energy interaction||||
+|Data Interaction||||
+|Spatial Interaction||||
+
+### Sub System 3
+||Sub System 1|Sub System 2|Sub System 4|
+|---|--------|-----------|-----------|
+|Material Interaction||||
+|Energy interaction||||
+|Data Interaction||||
+|Spatial Interaction||||
+
+### Sub System 4
+||Sub System 1|Sub System 2|Sub System 3|
+|---|--------|-----------|-----------|
+|Material Interaction||||
+|Energy interaction||||
+|Data Interaction||||
+|Spatial Interaction||||
