@@ -64,7 +64,7 @@
 
 |Function|Mean-1|Mean-2|Mean-3|Mean-4|
 |----------|-----------|-------------|-----------|------------|
-|Movement|![image](https://user-images.githubusercontent.com/46952231/52801168-524b9b80-30a3-11e9-90ca-8da9bd2f159c.png)|Belts|Air-cushion|Hybrid of belts and wheels|
+|Movement|![image](https://user-images.githubusercontent.com/46952231/52801168-524b9b80-30a3-11e9-90ca-8da9bd2f159c.png)||Air-cushion|Hybrid of belts and wheels|
 |Diffusion|End nipper|Wire stripper|Diagonal cutter|Pliers|
 |Holding|Fingers of robot|Open container|Pressure Pipe|   |
 
