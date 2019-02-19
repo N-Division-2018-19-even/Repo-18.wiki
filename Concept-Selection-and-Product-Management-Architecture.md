@@ -18,8 +18,11 @@
 |+Score||||||
 |-Score|||||
 |Total|||||
+### Justification of Pugh chart
+
 
 ### The best concept selected=
+
 
 ## Justification
 |Design Idea No.|Objectives|Score given|Justification|
@@ -41,7 +44,7 @@
 ||Cost|||
 ||Portability|||
 
-## Glass Box Representation
+## Clustering of Sub-function and function in to sub system in Glass box/function tree
 
 
 ## List of sub-systems
@@ -50,7 +53,7 @@
 3. Dismantling the bomb
 4. Holding the dismantled bomb
 
-## Interaction Details
+## System Interaction Details Table
 Material Interaction:
 Energy interaction:
 Data Interaction:
@@ -74,14 +77,6 @@ Spatial Interaction:
 
 ### Sub System 3
 ||Sub System 1|Sub System 2|Sub System 4|
-|---|--------|-----------|-----------|
-|Material Interaction||||
-|Energy interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
-
-### Sub System 4
-||Sub System 1|Sub System 2|Sub System 3|
 |---|--------|-----------|-----------|
 |Material Interaction||||
 |Energy interaction||||
