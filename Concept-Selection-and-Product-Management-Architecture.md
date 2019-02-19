@@ -56,8 +56,11 @@
 
 ## System Interaction Details Table
 Material Interaction:
+
 Energy interaction:
+
 Data Interaction:
+
 Spatial Interaction:
 
 ### Sub System 1
