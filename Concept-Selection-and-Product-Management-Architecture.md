@@ -11,6 +11,7 @@
 
 ## PUGH Chart
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|---------|-----------|-------------|-----------|----------------|-------------|
 |Safety| | |Datum | | |
 |User-friendly | | |Datum| | |
 |Cost|| | Datum| | |
