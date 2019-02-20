@@ -19,11 +19,9 @@
 |+Score|_|7|__|11|11|
 |-Score|_|-5|__|-5|-2|
 |Total|_|2|__|6|9|
+
+### The best concept selected=Concept design 4
 ### Justification of Pugh chart
-
-
-### The best concept selected=
-
 
 ## Justification
 |Design Idea No.|Objectives|Score given|Justification|
