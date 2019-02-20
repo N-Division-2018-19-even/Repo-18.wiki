@@ -54,15 +54,6 @@
 3. Dismantling the bomb
 4. Holding the dismantled bomb
 
-## System Interaction Details Table
-Material Interaction:
-
-Energy interaction:
-
-Data Interaction:
-
-Spatial Interaction:
-
 ### Sub System 1
 ||Sub System 2|Sub System 3|Sub System 4|
 |---|--------|-----------|-----------|
