@@ -52,7 +52,7 @@
 ![image](https://user-images.githubusercontent.com/46953249/53071496-6d396800-3508-11e9-807b-75a460549dd2.png)
 
 ## Glass box with clustering
-![image](https://user-images.githubusercontent.com/46953249/53079774-2d30b000-351d-11e9-9360-4918b6fca42d.png)
+![image](https://user-images.githubusercontent.com/46953249/53086098-70dde680-352a-11e9-897c-3dc8396f7a1d.png)
 
 ## List of sub-systems
 1. Gesture sensor controller
