@@ -65,23 +65,31 @@ Spatial Interaction:
 ### Sub System 1
 ||Sub System 2|Sub System 3|Sub System 4|
 |---|--------|-----------|-----------|
-|Material Interaction||||
-|Energy interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
+|Material Interaction|0|0|0|
+|Energy interaction|1|1|1|
+|Data Interaction|0|1|1|
+|Spatial Interaction|1|1|0|
 
 ### Sub System 2
 ||Sub System 1|Sub System 3|Sub System 4|
 |---|--------|-----------|-----------|
-|Material Interaction||||
-|Energy interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
+|Material Interaction|0|1|1|
+|Energy interaction|1|1|1|
+|Data Interaction|0|1|1|
+|Spatial Interaction|1|1|1|
 
 ### Sub System 3
 ||Sub System 1|Sub System 2|Sub System 4|
 |---|--------|-----------|-----------|
-|Material Interaction||||
-|Energy interaction||||
-|Data Interaction||||
-|Spatial Interaction||||
+|Material Interaction|0|0|1|
+|Energy interaction|1|0|0|
+|Data Interaction|0|1|0|
+|Spatial Interaction|0|1|1|
+
+### Sub System 4
+||Sub System 1|Sub System 2|Sub System 3|
+|---|--------|-----------|-----------|
+|Material Interaction||0|1|
+|Energy interaction|1|0|1|
+|Data Interaction|0|1|0|
+|Spatial Interaction|0|0|1|
