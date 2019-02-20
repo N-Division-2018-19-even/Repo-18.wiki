@@ -21,6 +21,8 @@
 |Total|_|2|__|6|9|
 
 ### The best concept selected=Concept design 4
+![image](https://user-images.githubusercontent.com/46956675/53082557-1db46580-3523-11e9-95c9-deb079c737d0.png)
+
 
 ### Justification of Pugh chart
 
