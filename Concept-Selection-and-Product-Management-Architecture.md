@@ -46,6 +46,7 @@
 ## Clustering of Sub-function and function in to sub system in Glass box/function tree
 ![image](https://user-images.githubusercontent.com/46953249/53071496-6d396800-3508-11e9-807b-75a460549dd2.png)
 
+![image](https://user-images.githubusercontent.com/46953249/53079774-2d30b000-351d-11e9-9360-4918b6fca42d.png)
 
 ## List of sub-systems
 1. Gesture sensor controller
