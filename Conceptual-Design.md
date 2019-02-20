@@ -71,6 +71,7 @@
 
 ## Conceptual designs
 ### Design 1: 
+![image](https://user-images.githubusercontent.com/46953249/53072276-b68ab700-350a-11e9-9de7-1a13b803706e.png)
 
 
 
