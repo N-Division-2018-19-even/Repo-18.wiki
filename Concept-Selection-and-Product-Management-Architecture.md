@@ -12,13 +12,13 @@
 ## PUGH Chart
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|-----------|-------------|-----------|----------------|-------------|
-|Safety| | |Datum | | |
-|User-friendly | | |Datum| | |
-|Cost|| | Datum| | |
-|Portability| | |Datum|  | |
-|+Score||||||
-|-Score|||||
-|Total|||||
+|Safety|4|-|Datum |++|+|
+|User-friendly |3|+ |Datum|+|++|
+|Cost|2|++|Datum|--|-|
+|Portability|1|-|Datum|-|+|
+|+Score|_|7|__|11|11|
+|-Score|_|-5|__|-5|-2|
+|Total|_|2|__|6|9|
 ### Justification of Pugh chart
 
 
