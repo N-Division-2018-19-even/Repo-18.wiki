@@ -21,7 +21,8 @@
 |Total|_|2|__|6|9|
 
 ### The best concept selected=Concept design 4
-![image](https://user-images.githubusercontent.com/46956675/53082557-1db46580-3523-11e9-95c9-deb079c737d0.png)
+![image](https://user-images.githubusercontent.com/46956675/53086118-79ceb800-352a-11e9-83d9-2494ae5c07ac.png)
+
 
 
 ### Justification of Pugh chart
@@ -51,8 +52,7 @@
 ![image](https://user-images.githubusercontent.com/46953249/53071496-6d396800-3508-11e9-807b-75a460549dd2.png)
 
 ## Glass box with clustering
-![image](https://user-images.githubusercontent.com/46953249/53085736-8bfc2680-3529-11e9-93c5-32ff48cd1dae.png)
-
+![image](https://user-images.githubusercontent.com/46953249/53079774-2d30b000-351d-11e9-9360-4918b6fca42d.png)
 
 ## List of sub-systems
 1. Gesture sensor controller
