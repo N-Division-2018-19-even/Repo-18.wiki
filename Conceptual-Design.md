@@ -71,15 +71,10 @@
 
 ## Conceptual designs
 ### Design 1: 
-![image](https://user-images.githubusercontent.com/46953249/53072276-b68ab700-350a-11e9-9de7-1a13b803706e.png)
-
-
 
 ### Design 2:
-![image](https://user-images.githubusercontent.com/46953249/53072525-5a746280-350b-11e9-845b-073461da35cf.png)
-
+![image](https://user-images.githubusercontent.com/46953249/53081621-3a4f9e00-3521-11e9-8ae5-446e1e17a27f.png)
 ### Design 3:
-![image](https://user-images.githubusercontent.com/46953249/53072696-f1d9b580-350b-11e9-9006-401428020ead.png)
-
+![image](https://user-images.githubusercontent.com/46953249/53081833-a6320680-3521-11e9-9572-98a8e2c6e1ee.png)
 ### Design 4:
-![image](https://user-images.githubusercontent.com/46953249/53073519-4120e580-350e-11e9-8927-84d5be9401c3.png)
+![image](https://user-images.githubusercontent.com/46953249/53081782-87337480-3521-11e9-9ffb-7a0e0e318a16.png)
