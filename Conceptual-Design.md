@@ -76,8 +76,7 @@
 
 
 ### Design 2:
-
-
+![image](https://user-images.githubusercontent.com/46953249/53072525-5a746280-350b-11e9-845b-073461da35cf.png)
 
 ### Design 3:
 
