@@ -82,10 +82,4 @@
 ![image](https://user-images.githubusercontent.com/46953249/53072696-f1d9b580-350b-11e9-9006-401428020ead.png)
 
 ### Design 4:
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/46953249/53073519-4120e580-350e-11e9-8927-84d5be9401c3.png)
