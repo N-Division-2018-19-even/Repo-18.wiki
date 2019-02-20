@@ -43,9 +43,11 @@
 ||Cost|-2|Due to less but cost effective sub-components,the cost would certainly come down|
 ||Portability|1|The device is handy due to less number of components and easy to be able to move on the rugged surface|
 
-## Clustering of Sub-function and function in to sub system in Glass box/function tree
+### Clustering of Sub-function and function in to sub system in Glass box/function tree
+## Functional tree VS Component hierarchy
 ![image](https://user-images.githubusercontent.com/46953249/53071496-6d396800-3508-11e9-807b-75a460549dd2.png)
 
+## Glass box with clustering
 ![image](https://user-images.githubusercontent.com/46953249/53079774-2d30b000-351d-11e9-9360-4918b6fca42d.png)
 
 ## List of sub-systems
