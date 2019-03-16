@@ -1,3 +1,5 @@
+## 
+## Bill of materials 
 |SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
 |---------|------------|---------|---------------|-------|-------|
 |1.|	Micro Controller|		|Arduino Mega 2560|	1|  |	
@@ -29,3 +31,5 @@
 |27.|	Connecting metal strip B   |  Acrylic sheet	|Tough(8x1x0.3)cm|	1|	|
 |28.|	Connecting metal strip c   | Acrylic sheet 	|Tough(4x1x0.3)cm|	1|	|
 
+## Flow Chart
+![image](https://user-images.githubusercontent.com/46956675/54471485-a8fddf80-47df-11e9-9849-7b9fc8159062.png)
