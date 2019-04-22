@@ -21,6 +21,27 @@
 |14.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
 |15.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
 
+## Subsystem 2 - Dismantling the bomb
+### Image of 3D model
+### Flow chart
+### Circuit diagram
+###  Bill of materials 
+|SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
+|---------|------------|---------|---------------|-------|-------|
+|1.|	Wire stripper|	|	Hard, sharp ends|	1|	|
+|2.|	Servo motor|	|	S3003|	1|	|
+|3.|	Servo motor holder|	Acrylic sheet|	3cm-5cm-0.5cm Good optical clarity, strong and tough|	1|	Cutting| 
+|4.|	Strong wire|	|	6cm|	1|	|
+|5.|	Platform for cutter tool|	Acrylic sheet|	6cm-4cm-0.4cm Good optical clarity, strong and tough|	1|	Cutting |
+|6.|	Long screws and bolts|	Metal| 	75mm|	4|	|
+|7.|	Nuts and bolts|	Metal| 		|5|	|
+|8.|	L-clamps|	Steel| |		2|	|
+|9.|	Micro Controller|	|	Arduino Mega 2560|	1|	|
+|10.|	Accelerometer| |		Mobile accelerometer|	1|	|
+|11.|	Bluetooth module|	|	|	1|	|
+|12.|	Spacers |Plastic	|	Plastic tube (55mm)|	4|	cutting|
+|13.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
+
 
 
 ## Flow Chart
