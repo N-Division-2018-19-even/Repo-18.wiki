@@ -1,7 +1,14 @@
 ## Subsystem 1 - Movement
+
 ### Image of 3D model
+
+
 ### Flow chart
+
+
 ### Circuit diagram
+
+
 ###  Bill of materials 
 |SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
 |---------|------------|---------|---------------|-------|-------|
@@ -22,9 +29,16 @@
 |15.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
 
 ## Subsystem 2 - Dismantling the bomb
+
 ### Image of 3D model
+
+
 ### Flow chart
+
+
 ### Circuit diagram
+
+
 ###  Bill of materials 
 |SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
 |---------|------------|---------|---------------|-------|-------|
@@ -42,7 +56,30 @@
 |12.|	Spacers |Plastic	|	Plastic tube (55mm)|	4|	cutting|
 |13.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
 
+## Subsystem 3 - Holding
+
+### Image of 3D model
 
 
-## Flow Chart
-![image](https://user-images.githubusercontent.com/46956675/54471485-a8fddf80-47df-11e9-9849-7b9fc8159062.png)
+### Flow chart
+
+
+### Circuit diagram
+
+
+###  Bill of materials 
+|SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
+|---------|------------|---------|---------------|-------|-------|
+|1.|	Holding tool|		|Strong |	1|	|
+|2.|	Nuts and bolts|	Metal| 	Hard| 	4|	|
+|3.|	L-clamps|	Metal| 	hard|	2|	|
+|4.|	DC motor|	|	|	1|	|
+|5.|	Two channel relay|	|	|	1|	|
+|6.|	Micro Controller|	|	Arduino Mega 2560|	1|	|
+|7.|	Bluetooth module|	|	|	1|	|
+|8.|	Accelerometer |	|	Mobile accelerometer|	1|	|
+|9.|	Jumper Wires|	|	Male to Female & Female to Female	15|	|
+
+
+
+
