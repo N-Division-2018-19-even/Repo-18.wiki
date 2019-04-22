@@ -7,6 +7,7 @@
 
 
 ### Circuit diagram
+![image](https://user-images.githubusercontent.com/46956675/56500594-24625780-6529-11e9-94eb-5aaf1301eabc.png)
 
 
 ###  Bill of materials 
@@ -37,6 +38,7 @@
 
 
 ### Circuit diagram
+![image](https://user-images.githubusercontent.com/46956675/56500622-3b08ae80-6529-11e9-950e-2ca1d222803c.png)
 
 
 ###  Bill of materials 
@@ -65,6 +67,7 @@
 
 
 ### Circuit diagram
+![image](https://user-images.githubusercontent.com/46956675/56500561-03016b80-6529-11e9-8789-be985e140c1f.png)
 
 
 ###  Bill of materials 
