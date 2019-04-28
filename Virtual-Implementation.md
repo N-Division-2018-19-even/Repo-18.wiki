@@ -1,6 +1,7 @@
 ## Subsystem 1 - Movement
 
 ### Image of 3D model
+![image](https://user-images.githubusercontent.com/46956675/56867708-0e133a80-6a06-11e9-82ab-94330b6fcbb7.png)
 
 
 ### Flow chart
@@ -33,6 +34,7 @@
 ## Subsystem 2 - Dismantling the bomb
 
 ### Image of 3D model
+![image](https://user-images.githubusercontent.com/46956675/56867721-4fa3e580-6a06-11e9-81a0-e9a459d6f0e8.png)
 
 
 ### Flow chart
@@ -63,6 +65,8 @@
 ## Subsystem 3 - Holding
 
 ### Image of 3D model
+![image](https://user-images.githubusercontent.com/46956675/56867751-bcb77b00-6a06-11e9-80f3-49ca3c1d8f19.png)
+
 
 
 ### Flow chart
