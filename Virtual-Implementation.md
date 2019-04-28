@@ -4,6 +4,7 @@
 
 
 ### Flow chart
+![image](https://user-images.githubusercontent.com/46956476/56864187-11de9700-69dd-11e9-8df0-c53de6b1207d.png)
 
 
 ### Circuit diagram
@@ -35,6 +36,7 @@
 
 
 ### Flow chart
+![image](https://user-images.githubusercontent.com/46956476/56864313-9da4f300-69de-11e9-9f17-5f53652ccd97.png)
 
 
 ### Circuit diagram
@@ -64,6 +66,8 @@
 
 
 ### Flow chart
+![image](https://user-images.githubusercontent.com/46956476/56864348-fffdf380-69de-11e9-8c93-eb4f75fbd954.png)
+
 
 
 ### Circuit diagram
