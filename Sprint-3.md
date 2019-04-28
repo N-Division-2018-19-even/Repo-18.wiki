@@ -1,5 +1,5 @@
 # Sprint name - Holding
-### Building Phase
+## Building Phase
 ## Fabrication Plan
 Things required:-
 
