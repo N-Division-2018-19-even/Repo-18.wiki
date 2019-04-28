@@ -30,7 +30,7 @@
 |17.|	Housing|	Foam sheet|	|	1|	|
 |18.|	Wire stripper|	|	Tough, sharp end|	1|	|
 |19.|	DC motor clamps|	Steel| |		4|	|
-|20.|	DC motor dummy|	Plastic| 	|	2|	|
+|20.|	DC motor dummy shafts|	Plastic| 	|	2|	|
 |21.|	Servo motor|	|	S3003|	1|	|
 |22.|	Servo motor holder|	Acrylic sheet|	3cm-5cm-0.5cm Good optical clarity, strong and tough|	1|	Cutting| 
 |23.|	Strong wire|		|6cm|	1|	|
