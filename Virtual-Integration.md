@@ -1,4 +1,6 @@
 ## Image of assembly of entire assembly
+![image](https://user-images.githubusercontent.com/46956675/56867751-bcb77b00-6a06-11e9-80f3-49ca3c1d8f19.png)
+
 
 ## Flow Chart
 ![image](https://user-images.githubusercontent.com/46956675/54471485-a8fddf80-47df-11e9-9849-7b9fc8159062.png)
