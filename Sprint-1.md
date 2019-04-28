@@ -1,4 +1,4 @@
-###  Subsystem 1: Movement
+#   Subsystem 1: Movement
 ## Fabrication plan
 ## Interaction aspect details
 ## Program
