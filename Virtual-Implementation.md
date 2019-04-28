@@ -24,7 +24,7 @@
 |8.|	wheels|	Plastic and rubber|		|4|	|
 |9.|	Chassis|	Sheet metal|	28cm-17cm-2cm|	1|	Cutting and bending|
 |10.|	DC motor clamps|	Steel| 		|4|	|
-|11.|	DC motor dummy|	Plastic| 		|2|	|
+|11.|	DC motor dummy shafts|	Plastic| 		|2|	|
 |12.|	Nuts and bolts|	Metal |	|	12|	|
 |13.|	Bluetooth module|	|	|	1|	|
 |14.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
