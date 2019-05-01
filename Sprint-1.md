@@ -17,6 +17,95 @@ The bot moves forward, backward, right and left according to the gesture given t
 
 ## Program
 
+void setup()
+
+{
+
+Serial.begin(9600);
+
+  pinMode(8,OUTPUT);
+
+  pinMode(9,OUTPUT);
+
+  pinMode(10,OUTPUT);
+
+  pinMode(11,OUTPUT);
+
+
+}
+
+void forward()
+
+{
+
+  digitalWrite(8,HIGH);
+
+  digitalWrite(9,LOW);
+
+  digitalWrite(10,HIGH);
+
+  digitalWrite(11,LOW);
+
+}
+
+void backward()
+
+{
+
+  digitalWrite(8,LOW);
+
+  digitalWrite(9,HIGH);
+
+  digitalWrite(10,LOW);
+
+  digitalWrite(11,HIGH);
+
+}
+
+void right()
+
+{
+
+  digitalWrite(8,HIGH);
+
+  digitalWrite(9,LOW);
+
+  digitalWrite(10,LOW);
+
+  digitalWrite(11,HIGH);
+
+}
+
+  void left()
+
+  {
+
+  digitalWrite(8,LOW);
+
+  digitalWrite(9,HIGH);
+
+  digitalWrite(10,HIGH);
+
+  digitalWrite(11,LOW);
+
+  }
+
+  void stop()
+
+  {
+
+  digitalWrite(8,LOW);
+
+  digitalWrite(9,LOW);
+
+  digitalWrite(10,LOW);
+
+  digitalWrite(11,LOW);
+
+}
+
+  }
+
 ## Built subsystem photo
 
 ## Functionality test report
