@@ -21,31 +21,54 @@ When the bot moved to the desired location ,the cutter was being instructed thro
 ## Program:-
 
 #include <Servo.h>
+
 Servo myservo;
+
 int pos = 0;
+
 void setup()
+
 {
+
 Serial.begin(9600);
+
  myservo.attach(7);
+
 }
+
 void loop()
+
 {
+
    char c=myservo.read();
+
 if(c=='a'){
+
    for (pos = 0; pos <= 90; pos += 1)
+
    { 
+
     myservo.write(pos);              
+
     delay(15);                      
+
   }
+
 }
-  if(c=='b'){
-  for (pos = 90; pos >= 0; pos -= 1)
-  {
-    myservo.write(pos);             
-    delay(15);  
-  } }            
   
-        
+if(c=='b'){
+
+  for (pos = 90; pos >= 0; pos -= 1)
+
+  {
+
+    myservo.write(pos);             
+
+    delay(15);  
+
+  }
+
+ }                
         }
 }
 
