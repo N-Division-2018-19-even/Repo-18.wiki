@@ -72,5 +72,10 @@ if(c=='b'){
         }
 }
 
+## Subsystem photo
+
+![image](https://user-images.githubusercontent.com/46956675/57357557-cd978780-7190-11e9-8f61-b50d44ec4428.png)
+
+
 ## Functionality test report
 In first attempt, it worked for sometime then the servo got stuck. Then we resolved the problem by rejoining the connections and then it worked again in the specified way and let our work to be done and now its working properly .But being an electric gadget , we cannot ascertain its functionality all the time and so sometimes it may get stuck too.But as per our last attempt to make it work ,it was working quite proficiently.
