@@ -79,3 +79,8 @@ if(c=='b'){
 
 ## Functionality test report
 In first attempt, it worked for sometime then the servo got stuck. Then we resolved the problem by rejoining the connections and then it worked again in the specified way and let our work to be done and now its working properly .But being an electric gadget , we cannot ascertain its functionality all the time and so sometimes it may get stuck too.But as per our last attempt to make it work ,it was working quite proficiently.
+
+
+## Assembled bot photo
+
+![image](https://user-images.githubusercontent.com/46956675/57357782-64644400-7191-11e9-823d-17c82f24a4f8.png)
