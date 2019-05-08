@@ -65,7 +65,7 @@
 ## Subsystem 3 - Holding
 
 ### Image of 3D model
-![image](https://user-images.githubusercontent.com/46956675/56867751-bcb77b00-6a06-11e9-80f3-49ca3c1d8f19.png)
+![image](https://user-images.githubusercontent.com/46956675/57357960-e3f21300-7191-11e9-97c4-2e99509712f4.png)
 
 
 
