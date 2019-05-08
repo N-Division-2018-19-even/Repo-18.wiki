@@ -63,7 +63,10 @@ Serial.begin(9600);
 
   }
 
-  
+  ## Subsystem photo
+![image](https://user-images.githubusercontent.com/46956675/57357695-26672000-7191-11e9-93d5-609aea00cd27.png)
+
 
 ## Functionality test report
 In first attempt, it worked for sometime then the gears got stucked. Then we resolved the problem by setting the gears properly in its place. Then the gripper was able to hold the bomb object and successfully place the bomb to the another place.
+
