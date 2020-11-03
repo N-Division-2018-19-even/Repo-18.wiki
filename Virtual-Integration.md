@@ -10,7 +10,7 @@
 ![image](https://user-images.githubusercontent.com/46956675/56500669-6ee3d400-6529-11e9-8499-eb5b9fe9624b.png)
 
 ## 
-## Bill of materials of entire system
+## Bill of materials of the entire system
 |SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
 |---------|------------|---------|---------------|-------|-------|
 |1.|	Micro Controller|	|	Arduino Mega 2560|	1||
